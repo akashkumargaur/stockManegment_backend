@@ -1,0 +1,43 @@
+import { Request, Response } from 'express';
+export declare const getteacherById: (id: string) => Promise<{
+    id: string;
+    profileImage: string | null;
+    createdAt: Date;
+    updatedAt: Date;
+    userId: string;
+    schoolId: string;
+    dateOfBirth: Date;
+    gender: string;
+    address: string;
+    firstName: string;
+    lastName: string | null;
+    subject: string;
+} | null>;
+declare const _default: {
+    markStudentAttendance: (req: any, res: any, next: any) => void;
+    markTeacherAttendance: (req: any, res: any, next: any) => void;
+    createAnnouncement: (req: any, res: any, next: any) => void;
+    assignStudentTask: (req: any, res: any, next: any) => void;
+    createTodo: (req: any, res: any, next: any) => void;
+    getTodos: (req: any, res: any, next: any) => void;
+    updateTodoStatus: (req: any, res: any, next: any) => void;
+    getTeacherSchedule: (req: any, res: any, next: any) => void;
+    getClassDetails: (req: any, res: any, next: any) => void;
+    getAllStudents: (req: any, res: any, next: any) => void;
+    createAssignment: (req: any, res: any, next: any) => void;
+    getAssignmentsForClass: (req: any, res: any, next: any) => void;
+    updateAssignmentStatus: (req: any, res: any, next: any) => void;
+    getTeacherHistory: (req: any, res: any, next: any) => void;
+    getTodoWithFilter: (req: any, res: any, next: any) => void;
+    getAssignmentWithFilter: (req: any, res: any, next: any) => void;
+    getstudentById: (req: any, res: any, next: any) => void;
+    createExam: (req: any, res: any, next: any) => void;
+    getExams: (req: any, res: any, next: any) => void;
+    getHistoryAttendance: (req: any, res: any, next: any) => void;
+    getTeacherMenuData: (req: Request, res: Response, next: any) => Promise<any>;
+    getHistoryAttendanceold: (req: any, res: any, next: any) => void;
+    markClassAttendance: (req: any, res: any, next: any) => void;
+    UploadImg: (req: any, res: any, next: any) => void;
+};
+export default _default;
+//# sourceMappingURL=teacherControllers.d.ts.map

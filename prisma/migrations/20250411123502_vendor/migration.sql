@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "Vendor" ALTER COLUMN "vendorGST" DROP NOT NULL,
+ALTER COLUMN "vendorAddress" DROP NOT NULL;

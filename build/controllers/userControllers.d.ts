@@ -1,0 +1,51 @@
+export declare const createUser: (req: any, res: any, next: any) => void;
+export declare const createAdmin: (req: any, res: any, next: any) => void;
+export declare const createWarehouse: (req: any, res: any, next: any) => void;
+export declare const createWarehouseusers: (req: any, res: any, next: any) => void;
+export declare const loginUser: (req: any, res: any, next: any) => void;
+export declare const getUserProfile: (req: any, res: any, next: any) => void;
+export declare const getAllVendors: (req: any, res: any, next: any) => void;
+export declare const getAllProducts: (req: any, res: any, next: any) => void;
+export declare const getAllPurchaseOrders: (req: any, res: any, next: any) => void;
+export declare const getAllInvoices: (req: any, res: any, next: any) => void;
+export declare const createPurchaseOrder: (req: any, res: any, next: any) => void;
+export declare const createInvoice: (req: any, res: any, next: any) => void;
+export declare const createVehicleType: (req: any, res: any, next: any) => void;
+export declare const getAllVehicleTypes: (req: any, res: any, next: any) => void;
+export declare const getVehicleTypeDetails: (req: any, res: any, next: any) => void;
+export declare const updateVehicleTypeParts: (req: any, res: any, next: any) => void;
+export declare const getPendingPurchaseOrdersByVendor: (req: any, res: any, next: any) => void;
+export declare const createInwardingEntry: (req: any, res: any, next: any) => void;
+export declare const updateMultipleProductStatus: (req: any, res: any, next: any) => void;
+export declare const createHistoricalEntry: (req: any, res: any, next: any) => void;
+export declare const assembleVehicle: (req: any, res: any, next: any) => void;
+export declare const checkPartAvailability: (req: any, res: any, next: any) => void;
+export declare const addPartsToVehicle: (req: any, res: any, next: any) => void;
+export declare const getAwaitingPartsVehicles: (req: any, res: any, next: any) => void;
+export declare const getVehicleDetailsWithParts: (req: any, res: any, next: any) => void;
+export declare const getVehiclesByStatus: (req: any, res: any, next: any) => void;
+export declare const updateMultipleVehicleStatus: (req: any, res: any, next: any) => void;
+export declare const getDashboardSummary: (req: any, res: any, next: any) => void;
+export declare const getProductTypeById: (req: any, res: any, next: any) => void;
+/** UPDATE ProductType Details */
+export declare const updateProductType: (req: any, res: any, next: any) => void;
+export declare const findSuppliersForProductType: (req: any, res: any, next: any) => void;
+export declare const logout: (req: any, res: any, next: any) => void;
+export declare const getUserById: (id: string) => Promise<{
+    id: string;
+    email: string | null;
+    contactNumber: string | null;
+    warehouse: {
+        id: string;
+        name: string;
+        createdAt: Date;
+        updatedAt: Date;
+        userId: string;
+        location: string;
+        capacity: number;
+    } | null;
+    role: import(".prisma/client").$Enums.UserRole;
+    profileImage: string | null;
+    salt: string;
+} | null>;
+//# sourceMappingURL=userControllers.d.ts.map

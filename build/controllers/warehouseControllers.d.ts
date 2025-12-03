@@ -1,0 +1,11 @@
+export declare const getWarehouseDetails: (req: any, res: any, next: any) => void;
+export declare const createZone: (req: any, res: any, next: any) => void;
+export declare const getWarehouseZones: (req: any, res: any, next: any) => void;
+export declare const createRack: (req: any, res: any, next: any) => void;
+export declare const updateRackStatus: (req: any, res: any, next: any) => void;
+export declare const getWarehouseStats: (req: any, res: any, next: any) => void;
+export declare const ProductNameController: (req: any, res: any, next: any) => void;
+export declare const calculateMrpReport: (req: any, res: any, next: any) => void;
+export declare const deleteVendor: (req: any, res: any, next: any) => void;
+export declare const deleteProducttype: (req: any, res: any, next: any) => void;
+//# sourceMappingURL=warehouseControllers.d.ts.map

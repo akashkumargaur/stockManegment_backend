@@ -1,0 +1,9 @@
+export declare const isAuthenticated: (req: any, res: any, next: any) => void;
+export declare const authorizeAdmin: (req: any, res: any, next: any) => void;
+export declare const authorizeWarehouseAdmin: (req: any, res: any, next: any) => void;
+export declare const authorizeINWARDING: (req: any, res: any, next: any) => void;
+export declare const authorizeSTORE: (req: any, res: any, next: any) => void;
+export declare const authorizePRODUCTION: (req: any, res: any, next: any) => void;
+export declare const authorizePDI_LINE: (req: any, res: any, next: any) => void;
+export declare const authorizeQUALITY_CONTROL: (req: any, res: any, next: any) => void;
+//# sourceMappingURL=Auth.d.ts.map

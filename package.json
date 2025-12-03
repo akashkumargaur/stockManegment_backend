@@ -1,0 +1,47 @@
+{
+  "name": "stockmanagement_backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "build/index.js",
+  "engines": {
+    "node": ">=20.x"
+  },
+  "scripts": {
+    "start": "node build/index",
+    "build": " tsc -p . && npx prisma generate",
+    "postinstall": " npm run build ",
+    "dev": "tsc-watch --onSuccess \"npm start\"",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/body-parser": "^1.19.5",
+    "@types/cookie-parser": "^1.4.7",
+    "@types/express": "^4.17.21",
+    "@types/lodash": "^4.17.10",
+    "@types/node": "^22.5.2",
+    "@types/qrcode": "^1.5.5",
+    "lodash": "^4.17.21",
+    "prisma": "^6.1.0",
+    "tsc-watch": "^6.2.0",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.25.0",
+    "@prisma/client": "^6.1.0",
+    "@types/cors": "^2.8.17",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/multer": "^1.4.12",
+    "body-parser": "^1.20.2",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "qrcode": "^1.5.4",
+    "xlsx": "^0.18.5",
+    "xml2js": "^0.6.2"
+  }
+}

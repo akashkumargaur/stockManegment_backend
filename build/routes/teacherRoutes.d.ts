@@ -1,0 +1,1 @@
+//# sourceMappingURL=teacherRoutes.d.ts.map

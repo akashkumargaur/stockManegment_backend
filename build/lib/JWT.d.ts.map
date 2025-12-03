@@ -1,0 +1,1 @@
+{"version":3,"file":"JWT.d.ts","sourceRoot":"","sources":["../../src/lib/JWT.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,OAAO,EAAE,MAAM,cAAc,CAAC;AAItC,cAAM,UAAU;WACD,oBAAoB,CAAC,IAAI,EAAE,GAAG,EAAC,YAAY,EAAC,MAAM;WAWlD,WAAW,CAAC,KAAK,EAAE,MAAM;CAOxC;AAED,eAAe,UAAU,CAAC"}
