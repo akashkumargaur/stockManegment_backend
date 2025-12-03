@@ -41,7 +41,10 @@ async function connectToDatabase() {
    console.log(`Using port: ${PORT}`);
 
    app.use(cors({
-     origin: process.env.ALLOWED_ORIGINS?.split(',') || 'http://localhost:3000',
+     origin: (origin, callback) => {
+       // Allow all origins
+       callback(null, true);
+     },
      methods: ['GET', 'POST', 'PUT', 'DELETE'],
      allowedHeaders: ['Content-Type', 'Authorization'],
      credentials: true,
