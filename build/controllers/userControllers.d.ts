@@ -31,21 +31,5 @@ export declare const getProductTypeById: (req: any, res: any, next: any) => void
 export declare const updateProductType: (req: any, res: any, next: any) => void;
 export declare const findSuppliersForProductType: (req: any, res: any, next: any) => void;
 export declare const logout: (req: any, res: any, next: any) => void;
-export declare const getUserById: (id: string) => Promise<{
-    id: string;
-    email: string | null;
-    contactNumber: string | null;
-    warehouse: {
-        id: string;
-        name: string;
-        createdAt: Date;
-        updatedAt: Date;
-        userId: string;
-        location: string;
-        capacity: number;
-    } | null;
-    role: import(".prisma/client").$Enums.UserRole;
-    profileImage: string | null;
-    salt: string;
-} | null>;
+export declare const getUserById: (id: string) => Promise<any>;
 //# sourceMappingURL=userControllers.d.ts.map

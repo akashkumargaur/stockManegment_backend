@@ -9,7 +9,6 @@
   "scripts": {
     "start": "node build/index",
     "build": " tsc -p . && npx prisma generate",
-    "postinstall": " npm run build ",
     "dev": "tsc-watch --onSuccess \"npm start\"",
     "test": "echo \"Error: no test specified\" && exit 0"
   },
